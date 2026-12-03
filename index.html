@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stuck Up Sticker Company · South Toms River, NJ</title>
+<meta name="description" content="Stickers, truck lettering, signs, banners and trade show displays. Doing work for those who do work.">
+<link rel="icon" href="img/logo.jpg">
+<style>
+:root{--blue:#1f6bff;--orange:#f26a1b;--red:#d62828;--purple:#6b3fa0;--cyan:#25b5d0;--ink:#111;--paper:#fff7ea}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;color:#fff;background:#14101f;
+background-image:radial-gradient(rgba(255,255,255,.06) 1.5px,transparent 1.5px);background-size:22px 22px;overflow-x:hidden}
+h1,h2,h3{font-family:Impact,"Arial Black",sans-serif;text-transform:uppercase;letter-spacing:.5px;margin:0}
+a{color:inherit}
+nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:10px 22px;background:rgba(20,16,31,.92);backdrop-filter:blur(6px);border-bottom:3px solid var(--orange)}
+nav img{width:46px;height:46px;border-radius:50%;border:3px solid #fff;object-fit:cover}
+nav b{font-family:Impact,sans-serif;font-size:20px;letter-spacing:1px}
+nav .sp{flex:1}nav a.l{text-decoration:none;font-weight:700;font-size:14px;opacity:.85}nav a.l:hover{opacity:1;color:var(--cyan)}
+.btn{display:inline-block;background:var(--orange);color:#111;font-weight:900;text-decoration:none;padding:12px 22px;border-radius:999px;border:3px solid #fff;box-shadow:4px 4px 0 #000;transition:.15s;cursor:pointer;font-size:16px;font-family:inherit}
+.btn:hover{transform:translate(-2px,-2px) rotate(-1.5deg);box-shadow:7px 7px 0 #000}
+.btn.blue{background:var(--blue);color:#fff}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;max-width:1150px;margin:0 auto;padding:60px 22px 40px}
+.hero h1{font-size:clamp(56px,10vw,128px);line-height:.88;text-shadow:5px 5px 0 var(--purple)}
+.hero h1 em{font-style:normal;color:var(--orange);display:block;text-shadow:5px 5px 0 var(--red)}
+.hero p{font-size:20px;max-width:520px;line-height:1.45}
+.tag{display:inline-block;background:var(--cyan);color:#111;font-weight:900;padding:5px 12px;transform:rotate(-2deg);margin-bottom:16px;border:2px solid #000}
+.sticker{background:#fff;padding:10px;border-radius:26px;box-shadow:0 0 0 2px rgba(0,0,0,.25),5px 7px 14px rgba(0,0,0,.55);display:inline-block;transition:transform .2s}
+.sticker img{display:block;width:100%;border-radius:18px}
+.hero .big{position:relative;width:min(440px,92%);margin:auto;transform:rotate(4deg)}
+.hero .big .sticker{border-radius:50%;padding:12px;width:100%}.hero .big .sticker img{border-radius:50%;aspect-ratio:1}
+.hero .big:hover{animation:wob .5s}
+@keyframes wob{25%{transform:rotate(-3deg) scale(1.03)}75%{transform:rotate(9deg) scale(1.03)}}
+.burst{position:absolute;right:-18px;top:-16px;background:var(--red);color:#fff;font-family:Impact,sans-serif;font-size:22px;padding:18px 14px;border-radius:50%;transform:rotate(14deg);border:4px solid #fff;text-align:center;line-height:1}
+.marquee{background:var(--orange);color:#111;font-family:Impact,sans-serif;font-size:26px;white-space:nowrap;overflow:hidden;border-block:4px solid #000;transform:rotate(-1deg);margin:20px -10px}
+.marquee span{display:inline-block;padding:10px 0;animation:mq 28s linear infinite}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{max-width:1150px;margin:0 auto;padding:56px 22px}
+section h2{font-size:clamp(36px,6vw,64px);margin-bottom:8px;text-shadow:3px 3px 0 var(--purple)}
+.sub{opacity:.85;font-size:18px;margin:0 0 26px}
+#wall{position:relative;height:620px;border:4px dashed rgba(255,255,255,.35);border-radius:24px;background:rgba(255,255,255,.04);overflow:hidden;touch-action:none}
+#wall .sticker{position:absolute;width:190px;cursor:grab;user-select:none}
+#wall .sticker:active{cursor:grabbing;transform:scale(1.08) rotate(0deg)!important;z-index:99}
+#wall .hint{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);background:#000a;padding:6px 14px;border-radius:99px;font-size:14px;pointer-events:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+.card{background:var(--paper);color:#111;border-radius:20px;padding:22px;border:3px solid #000;box-shadow:6px 6px 0 var(--blue);transition:.2s}
+.card:nth-child(2n){box-shadow:6px 6px 0 var(--orange)}.card:nth-child(3n){box-shadow:6px 6px 0 var(--purple)}
+.card:hover{transform:translateY(-6px) rotate(-1deg)}
+.card .e{font-size:38px}.card h3{font-size:24px;margin:6px 0}.card p{margin:0;line-height:1.4}
+.work{columns:3 260px;column-gap:22px}
+.work figure{break-inside:avoid;margin:0 0 22px;position:relative}
+.work figure:nth-child(odd) .sticker{transform:rotate(-1.5deg)}.work figure:nth-child(even) .sticker{transform:rotate(1.5deg)}
+.work .sticker:hover{transform:rotate(0) scale(1.03)}
+.work figcaption{margin-top:8px;font-weight:700;font-size:15px;text-align:center}
+.slap{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+#pad{position:relative;height:340px;border-radius:24px;background:#2a2340 url(img/photo-06.jpg) center/cover;border:4px solid #fff;overflow:hidden;cursor:crosshair}
+#pad .s{position:absolute;width:84px;height:84px;border-radius:50%;border:4px solid #fff;object-fit:cover;box-shadow:2px 3px 8px #000a;animation:slap .25s ease-out;pointer-events:none}
+@keyframes slap{from{transform:scale(2.2) rotate(40deg);opacity:0}}
+#pad .hint{position:absolute;left:12px;top:12px;background:#000b;padding:6px 12px;border-radius:99px;font-size:14px}
+form{background:var(--paper);color:#111;border:4px solid #000;border-radius:22px;padding:26px;box-shadow:8px 8px 0 var(--orange);display:grid;gap:12px}
+form label{font-weight:900;font-size:14px;text-transform:uppercase}
+form input,form select,form textarea{width:100%;padding:12px;border:3px solid #000;border-radius:12px;font:inherit;background:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+footer{text-align:center;padding:40px 22px 60px;border-top:4px solid var(--orange);background:#0d0a16}
+footer img{width:90px;border-radius:50%;border:4px solid #fff}
+footer p{margin:6px 0}.small{opacity:.55;font-size:12px;margin-top:20px}
+@media(max-width:800px){.hero,.slap,.two{grid-template-columns:1fr}nav a.l{display:none}#wall{height:560px}}
+</style></head><body>
+
+<nav><img src="img/logo.jpg" alt="Stuck Up Sticker Company logo"><b>STUCK UP STICKER CO.</b><span class="sp"></span>
+<a class="l" href="#wall">Sticker wall</a><a class="l" href="#what">What we do</a><a class="l" href="#work">Our work</a><a class="l" href="#quote">Get a quote</a>
+<a class="btn" href="tel:+16092761694" style="padding:8px 16px;font-size:14px">(609) 276-1694</a></nav>
+
+<header class="hero">
+ <div>
+  <span class="tag">SOUTH TOMS RIVER, NJ · SINCE THE FIRST PEEL</span>
+  <h1>Get<em>Stuck Up.</em></h1>
+  <p>Stickers, truck lettering, signs, banners and trade show displays. <b>Doing work for those who do work.</b> Big job or one weird sticker, you get what you need.</p>
+  <p style="margin-top:22px"><a class="btn" href="#quote">Get a quote</a> &nbsp; <a class="btn blue" href="#wall">Play with the stickers ↓</a></p>
+ </div>
+ <div class="big"><div class="burst">100%<br>REAL<br>WORK</div><div class="sticker"><img src="img/logo.jpg" alt="Stuck Up wizard-cyborg mascot"></div></div>
+</header>
+
+<div class="marquee"><span id="mq"></span></div>
+
+<section id="wall-s"><h2>The Sticker Wall</h2>
+<p class="sub">Drag them around. Flip them. Make a mess. Every one is real work out of this shop.</p>
+<div id="wall"><div class="hint">drag a sticker · double-click to spin it</div></div></section>
+
+<section id="what"><h2>What we stick on</h2><p class="sub">If it holds still, we can put your name on it. If it drives, even better.</p>
+<div class="grid">
+<div class="card"><div class="e">🎨</div><h3>Die-cut stickers</h3><p>Any shape, any size, holographic foil too. Bands, brands, bumper, laptop.</p></div>
+<div class="card"><div class="e">🚚</div><h3>Truck lettering</h3><p>Vans, box trucks and cabs that get noticed on the road. Phone number big enough to read at a red light.</p></div>
+<div class="card"><div class="e">🪧</div><h3>Signs</h3><p>Shop signs, wall decals and dimensional signs that make a storefront look like it means business.</p></div>
+<div class="card"><div class="e">🏳️</div><h3>Banners</h3><p>Wide-format printing for events, job sites and grand openings.</p></div>
+<div class="card"><div class="e">🎪</div><h3>Trade show displays</h3><p>Show up looking bigger than your booth.</p></div>
+<div class="card"><div class="e">💼</div><h3>Business cards &amp; more</h3><p>Cards, and "way more". Ask us, the answer is usually yes.</p></div>
+</div></section>
+
+<section id="work"><h2>Work that works</h2><p class="sub">Local trades, schools, bands and shops. Real jobs, straight from the shop floor.</p>
+<div class="work" id="workgrid"></div></section>
+
+<section><div class="slap"><div><h2>Slap one on</h2><p class="sub">Click the case. Go ahead. It's very satisfying, and that's the whole business.</p><a class="btn blue" href="#quote">Now do it for real ↓</a></div>
+<div id="pad"><div class="hint">click to slap a sticker</div></div></div></section>
+
+<section id="quote"><div class="two"><div><h2>Tell us what you need</h2><p class="sub">No fancy forms. Say what it is, how many, and when. We'll get back to you. Prefer to talk? Call <a href="tel:+16092761694"><b>(609) 276-1694</b></a>. Curbside pickup available.</p>
+<div class="sticker" style="transform:rotate(-3deg);max-width:300px"><img src="img/photo-12.jpg" alt="Wide-format printer running in the shop"></div></div>
+<form onsubmit="return send(event)">
+<label>Your name<input id="n" required></label>
+<label>What do you need?<select id="t"><option>Stickers</option><option>Truck / van lettering</option><option>Sign</option><option>Banner</option><option>Trade show display</option><option>Business cards</option><option>Something else</option></select></label>
+<label>Tell us about it<textarea id="m" rows="4" placeholder="How many, what size, when you need it…"></textarea></label>
+<label>Phone or email<input id="c" required></label>
+<button class="btn" type="submit">Send it →</button></form></div></section>
+
+<footer><img src="img/logo.jpg" alt="logo"><h3 style="margin-top:12px;font-size:28px">Stuck Up Sticker Company</h3>
+<p>10 Bucknell Dr, South Toms River, NJ 08757</p><p>(609) 276-1694 · stuckupstickercompany@gmail.com</p>
+<p><a href="https://www.facebook.com/StuckUpStickerCompany">Follow us on Facebook</a></p>
+<p class="small">Concept preview made with photos from the company's public Facebook page. Not live.</p></footer>
+
+<script>
+const words=["STICKERS","TRUCK LETTERING","SIGNS","BANNERS","TRADE SHOW","BUSINESS CARDS","DOING WORK FOR THOSE WHO DO WORK","STUCK UP"];
+document.getElementById('mq').textContent=(words.join(" ★ ")+" ★ ").repeat(4);
+const stick=[["photo-03","Winking devil"],["photo-04","Floating world"],["photo-05","Holographic"],["photo-08","Junior officer"],["photo-09","East Dover Bears"],["photo-01","Staffa Stone"],["logo","The wizard"]];
+const wall=document.getElementById('wall');let z=1;
+stick.forEach((s,i)=>{const d=document.createElement('div');d.className='sticker';
+ d.style.left=(6+i*12)%72+'%';d.style.top=(8+(i*23)%55)+'%';d.style.transform=`rotate(${(i%2?1:-1)*(4+i*3)}deg)`;d.dataset.r=(i%2?1:-1)*(4+i*3);
+ if(s[0]=='logo'){d.style.borderRadius='50%'}
+ d.innerHTML=`<img src="img/${s[0]}.jpg" alt="${s[1]}" draggable="false">`;wall.appendChild(d);
+ let ox,oy,drag=false;
+ d.addEventListener('pointerdown',e=>{drag=true;d.setPointerCapture(e.pointerId);const r=d.getBoundingClientRect();ox=e.clientX-r.left;oy=e.clientY-r.top;d.style.zIndex=++z});
+ d.addEventListener('pointermove',e=>{if(!drag)return;const w=wall.getBoundingClientRect();d.style.left=Math.max(0,Math.min(w.width-d.offsetWidth,e.clientX-w.left-ox))+'px';d.style.top=Math.max(0,Math.min(w.height-d.offsetHeight,e.clientY-w.top-oy))+'px'});
+ d.addEventListener('pointerup',()=>drag=false);
+ d.addEventListener('dblclick',()=>{d.dataset.r=+d.dataset.r+90;d.style.transition='transform .4s';d.style.transform=`rotate(${d.dataset.r}deg)`;setTimeout(()=>d.style.transition='',450)});
+});
+const jobs=[["photo-01","Staffa Stone Garden Center · dimensional sign"],["photo-07","C.J. Hesse Contractors · cab lettering"],["photo-10","Proficient Plumbing &amp; Heating · full van"],["photo-06","USELESS · custom road case art"],["photo-11","Concrete &amp; hardscaping truck · lettering + QR"],["photo-02","On the shop floor"],["photo-09","East Dover Bears · wall decal"]];
+document.getElementById('workgrid').innerHTML=jobs.map(j=>`<figure><div class="sticker"><img loading="lazy" src="img/${j[0]}.jpg" alt=""></div><figcaption>${j[1]}</figcaption></figure>`).join('');
+const pad=document.getElementById('pad');pad.addEventListener('click',e=>{const r=pad.getBoundingClientRect();const i=document.createElement('img');i.src='img/logo.jpg';i.className='s';i.style.left=(e.clientX-r.left-42)+'px';i.style.top=(e.clientY-r.top-42)+'px';i.style.transform=`rotate(${Math.random()*60-30}deg)`;pad.appendChild(i)});
+function send(e){e.preventDefault();const b=encodeURIComponent(`Name: ${n.value}\nNeed: ${t.value}\n\n${m.value}\n\nContact: ${c.value}`);location.href=`mailto:stuckupstickercompany@gmail.com?subject=${encodeURIComponent('Quote request: '+t.value)}&body=${b}`;return false}
+</script></body></html>
